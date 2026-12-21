@@ -43,6 +43,10 @@ later.
   - Mono is used for numbers, durations, ids and keys.
 - **Motion**: 120 to 150 ms ease-out on hover, focus, chips, menus and toasts. There are no page transitions and no
   hover scrub; all motion is off under reduced motion.
+  - **Update, Mon 21 Dec 2026 (operator): reduced motion is supported but no longer the default.** An app sets
+    `<html data-motion="full">` (default) or `"reduced"` from its own setting; the system's
+    `prefers-reduced-motion` only applies to apps that set no `data-motion`. Apps may add page transitions
+    (vault-hub: 200 to 300 ms, in the history's direction, and a card-to-hero morph).
 - **Signals**:
   - Success, danger, warning and info always come with a word or an icon.
   - Charts use the five accents as categories, plus a ramp of the active accent.
