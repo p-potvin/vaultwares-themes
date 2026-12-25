@@ -314,7 +314,7 @@ icon("image", "documents", R(3, 4, 18, 16, gap="left"), C(8.5, 9.5, 1.8), P((21,
 
 # Media
 icon("play", "media", G((5.5, 3.5), (20, 12), (5.5, 20.5), gap=2))
-icon("pause", "media", R(5.5, 4, 4.5, 16, 1.5, gap="left"), R(14, 4, 4.5, 16, 1.5))
+icon("pause", "media", R(5.5, 4, 4.5, 16, 1.5), R(14, 4, 4.5, 16, 1.5), nogap=True)  # no gap: michael, Thu 24 Dec 2026
 icon("stop", "media", R(4.5, 4.5, 15, 15, gap="left"))
 icon("skip-forward", "media", G((4, 4.5), (15, 12), (4, 19.5), gap=2), L(19, 4.5, 19, 19.5))
 icon("skip-back", "media", G((20, 4.5), (9, 12), (20, 19.5), gap=2), L(5, 4.5, 5, 19.5))
