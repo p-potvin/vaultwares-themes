@@ -49,7 +49,7 @@ function useSpot(count: number, cols = 0) {
     if (next == null) return;
     e.preventDefault(); if (next >= 0 && next < count) setI(next);
   };
-  return { i, setI, props: { tabIndex: 0, role: "group", onKeyDown: keys, onPointerLeave: () => setI(null), onBlur: () => setI(null) } };
+  return { i: i != null && i >= 0 && i < count ? i : null, setI, props: { tabIndex: 0, role: "group", onKeyDown: keys, onPointerLeave: () => setI(null), onBlur: () => setI(null) } };
 }
 
 /* ---- the frame ---- */
@@ -214,7 +214,7 @@ export interface BoxPlotProps { label: string; rows: { name: string; min: number
 /** How spread out a measure is: the box holds the middle half, the bright line is the median, the thin line runs from the least to the most. */
 export function BoxPlot({ label, rows, format = shortNumber }: BoxPlotProps) {
   const [ref, w] = useWidth(), spot = useSpot(rows.length);
-  const L = Math.min(130, w * 0.28), R = 16, H = 32, xs = ticks(Math.max(...rows.map((r) => r.max)), 5), top = xs[xs.length - 1], px = (v: number) => L + (v / top) * (w - L - R), r = spot.i == null ? null : rows[spot.i];
+  const L = Math.min(130, w * 0.28), R = 16, H = 32, xs = ticks(Math.max(...rows.map((r) => r.max), 1), 5), top = xs[xs.length - 1], px = (v: number) => L + (v / top) * (w - L - R), r = spot.i == null ? null : rows[spot.i];
   return (
     <div ref={ref} className="vwsq-plot" aria-label={label} {...spot.props}>
       <svg width={w} height={rows.length * H + 22} aria-hidden="true">
@@ -255,17 +255,17 @@ export function DayRing({ label, hours, format = shortNumber, unit = "", size = 
 export interface RaceChartProps { label: string; /** Every name, in a fixed order: it sets the colours. */ names: string[]; frames: { at: string; values: Record<string, number> }[]; /** Rows shown. */ top?: number; format?: Format; /** Milliseconds per frame. */ speed?: number; start?: number }
 /** How a ranking changed over time. It never starts by itself; the slider reaches any moment. */
 export function RaceChart({ label, names, frames, top = 6, format = shortNumber, speed = 700, start }: RaceChartProps) {
-  const [i, setI] = useState(start ?? frames.length - 1), [play, setPlay] = useState(false), f = frames[i];
+  const last = Math.max(0, frames.length - 1), [at, setI] = useState(start ?? Infinity), [play, setPlay] = useState(false), i = Math.min(at, last), f = frames[i] ?? { at: "", values: {} };
   useEffect(() => {
     if (!play) return undefined;
-    const t = setTimeout(() => (i < frames.length - 1 ? setI(i + 1) : setPlay(false)), speed);
+    const t = setTimeout(() => (i < last ? setI(i + 1) : setPlay(false)), speed);
     return () => clearTimeout(t);
-  }, [play, i, frames.length, speed]);
+  }, [play, i, last, speed]);
   const order = [...names].sort((a, b) => (f.values[b] ?? 0) - (f.values[a] ?? 0)), max = Math.max(...Object.values(f.values), 1);
   return (
     <div className="vwsq-race" role="group" aria-label={label}>
-      <div className="vwsq-race__top"><button type="button" aria-label={play ? "Pause" : "Play"} onClick={() => { if (!play && i === frames.length - 1) setI(0); setPlay(!play); }}><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">{play ? <path d="M5 3v10M11 3v10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /> : <path d="M4.5 2.8v10.4L13 8z" fill="currentColor" />}</svg></button>
-        <input type="range" className="vwsq-slider" aria-label="Moment" aria-valuetext={f.at} min={0} max={frames.length - 1} value={i} onChange={(e) => { setPlay(false); setI(+e.target.value); }} /><strong>{f.at}</strong></div>
+      <div className="vwsq-race__top"><button type="button" aria-label={play ? "Pause" : "Play"} onClick={() => { if (!play && i === last) setI(0); setPlay(!play); }}><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">{play ? <path d="M5 3v10M11 3v10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /> : <path d="M4.5 2.8v10.4L13 8z" fill="currentColor" />}</svg></button>
+        <input type="range" className="vwsq-slider" aria-label="Moment" aria-valuetext={f.at} min={0} max={last} value={i} onChange={(e) => { setPlay(false); setI(+e.target.value); }} /><strong>{f.at}</strong></div>
       <ol style={{ height: Math.min(top, names.length) * 34 }}>{names.map((n) => { const p = order.indexOf(n), v = f.values[n] ?? 0; return (
         <li key={n} aria-hidden={p >= top} style={{ transform: `translateY(${Math.min(p, top) * 34}px)`, opacity: p < top ? 1 : 0, transitionDuration: play ? `${speed}ms` : undefined }}><span className="name">{n}</span><span className="lane"><i style={{ width: `${(v / max) * 100}%`, background: chartColor(names.indexOf(n)), transitionDuration: play ? `${speed}ms` : undefined }} /><b>{format(v)}</b></span></li>); })}</ol>
     </div>

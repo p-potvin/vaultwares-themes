@@ -362,7 +362,7 @@ export interface Person { id: string; name: string; role?: string; pic?: string 
 export const PeopleRow = ({ people, onOpen }: { people: Person[]; onOpen?: (id: string) => void }) => (
   <div className="vwr-people">{people.map((p) => (
     <button key={p.id} type="button" className="vwr-person" onClick={() => onOpen?.(p.id)}>
-      {p.pic ? <img src={p.pic} alt="" loading="lazy" /> : <i aria-hidden="true">{p.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join("")}</i>}
+      {p.pic ? <img src={p.pic} alt="" loading="lazy" /> : <i aria-hidden="true">{p.name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("")}</i>}
       <span style={{ minWidth: 0 }}><strong>{p.name}</strong>{p.role && <span>{p.role}</span>}</span>
     </button>
   ))}</div>

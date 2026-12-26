@@ -126,7 +126,7 @@ export function SuggestSearch({ value, onChange, items, onPick, onSubmit, help, 
           }} />
       </label>
       {shown && (
-        <div className="vwnr-menu vwnr-suggest-pop" id={id} role="listbox" aria-label="Suggestions">
+        <div className="vwnr-menu vwnr-suggest-pop" id={id} role="listbox" aria-label="Suggestions" onMouseDown={(e) => e.preventDefault()}>
           {showHelp ? <div className="vwnr-suggest-help">{help!.map((h) => <React.Fragment key={h.type}><code>{h.type}</code><span>{h.does}</span></React.Fragment>)}</div>
             : items.length === 0 ? <div className="vwnr-menu-label" style={{ textTransform: "none", letterSpacing: 0 }}>No suggestion. Enter searches for “{value}”.</div>
               : items.map((x, i) => (
@@ -192,7 +192,7 @@ export function PersonCard({ name, sub, pic: p, logo, actions, selected, onOpen,
     </div>
   );
 }
-const initials = (n: string) => n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 
 export function CastRow({ people, onOpen }: { people: { id: string; name: string; role?: string; pic?: Pic }[]; onOpen?: (id: string) => void }) {
   return (
