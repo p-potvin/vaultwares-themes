@@ -119,7 +119,7 @@ Categorical (`--vwnr-cat-1..5`): `#ff2c3f`, `#0d8dc1`, `#9070cc`, `#df4e98`, `#b
 
 | Group | Tokens |
 |---|---|
-| Type | `--vwnr-font-ui` Inter Tight, `--vwnr-font-mono` JetBrains Mono; sizes xs 11, sm 12, md 14 (body), lg 17, xl 20, 2xl 24, 3xl 29 (scale 1.2); leading 1.45 / 1.2 |
+| Type | `--vwnr-font-ui` Inter Tight, `--vwnr-font-mono` Geist Mono; sizes xs 11, sm 12, md 14 (body), lg 17, xl 20, 2xl 24, 3xl 29 (scale 1.2); leading 1.45 / 1.2 |
 | Space | 4, 8, 12, 16, 20, 24, 32 (`--vwnr-space-1..8`) |
 | Radius | xs 4, sm 7, default 8 (buttons, chips), md 9 (inputs), lg 10, xl 12 (cards), pill |
 | Sizes | top bar 56, control 34 (sm 28), input 38, chip 30, row 36, card min 200 (slider 180-220), gap 12, click floor 32 |

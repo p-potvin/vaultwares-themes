@@ -1,5 +1,8 @@
 # VaultWares-Revisited: Design System
 
+> Replaced by [vaultwares-redesign](../vaultwares-redesign/README.md) (Sat, 26 Dec 2026). New work starts there; this folder stays for
+> the apps that have not moved yet.
+
 ## Overview
 
 VaultWares-Revisited represents an evolution of VaultWares's identity, merging its classic "Paper & Gold" secure-facility aesthetic with a "Hacker Console" dynamic.

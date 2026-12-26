@@ -5,7 +5,7 @@ design tokens, reusable UI references, theme exports, and agent/IDE guidance.
 
 ## IMPORTANT
 
-The old theme has been replaced by VaultWares Redesign, using warm mode (paper color) and console mode (aubergine, deep purple) together coexisting inside the same apps. New LEDs with 5 different colors, a slow smooth pulsing animation to be used sparsely to represent connectivity, active/working state. Fonts are Inter, Segoe UI, regular weight for serif and sans-serif fonts. JetBrains Mono Thin/Regular is used for console logs, code snippets, monospace fonts. The golden V is the official logo, icon and favicon.
+The old theme has been replaced by the VaultWares Redesign, in full in `vaultwares-redesign/` since Sat, 26 Dec 2026: apps are dark aubergine (console), documents and public reading pages are paper, and there is no switch between them. Violet marks what you can press, gold is for the name, the logo and ratings. Pridi for titles, Google Sans Flex for text, JetBrains Mono for data. LEDs with 5 different colors and a slow smooth pulsing animation are used sparsely for connectivity and active/working states. Apps that have not moved yet keep the earlier version, `vaultwares-revisited/` (warm and console mode side by side; Inter and Segoe UI). The golden V is the official logo, icon and favicon.
 
 The repo is intentionally small at the root. Start here:
 
@@ -135,6 +135,8 @@ VaultWares is built on three principles:
 ---
 
 ## Color Tokens (quick reference)
+
+These are the tokens from before the Redesign. For new work, use `vaultwares-redesign/`, where the action color is violet.
 
 | Token | Hex | Usage |
 |---|---|---|

@@ -11,6 +11,8 @@ import {
 } from "../icons/react";
 
 export * from "../icons/react";
+export * from "./media";
+export { Player, clock, type PlayerProps, type PlayerMenu, type Pin } from "./player";
 
 const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(" ");
 

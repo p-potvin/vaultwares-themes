@@ -49,7 +49,7 @@ def main() -> None:
             out.append(f"| {r['mode']} | {r['signal']} `{r['value']}` on surface-3 / on its own tint | "
                        f"{r['on_surface3']} / {r['on_own_tint']} |")
     out += ["", "## Geometry, type, motion (`vaultnoir.css`)", "", "| Group | Tokens |", "|---|---|",
-            "| Type | `--vwnr-font-ui` Inter Tight, `--vwnr-font-mono` JetBrains Mono; sizes xs 11, sm 12, md 14 (body), lg 17, xl 20, 2xl 24, 3xl 29 (scale 1.2); leading 1.45 / 1.2 |",
+            "| Type | `--vwnr-font-ui` Inter Tight, `--vwnr-font-mono` Geist Mono; sizes xs 11, sm 12, md 14 (body), lg 17, xl 20, 2xl 24, 3xl 29 (scale 1.2); leading 1.45 / 1.2 |",
             "| Space | 4, 8, 12, 16, 20, 24, 32 (`--vwnr-space-1..8`) |",
             "| Radius | xs 4, sm 7, default 8 (buttons, chips), md 9 (inputs), lg 10, xl 12 (cards), pill |",
             "| Sizes | top bar 56, control 34 (sm 28), input 38, chip 30, row 36, card min 200 (slider 180-220), gap 12, click floor 32 |",

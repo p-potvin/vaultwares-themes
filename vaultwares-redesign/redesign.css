@@ -1,0 +1,103 @@
+/* VaultWares Redesign: type, sizes, motion and base elements (michael's design interview, Sat, 26 Dec 2026).
+   Colours live in tokens.css (generated and checked). Load this file, then components.css.
+   Put class="vwr" on <body>. data-screen="phone" or "tv" on <html> forces a screen; phones are detected by width without it.
+   A computer app whose window can be narrow sets "computer". */
+
+@import url("./fonts/fonts.css");
+@import url("./tokens.css");
+
+:root {
+  color-scheme: dark;
+  --vwr-font-title: "Pridi", Georgia, "Times New Roman", serif;
+  --vwr-font-text: "Google Sans Flex", "Segoe UI", system-ui, sans-serif;
+  --vwr-font-data: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  --vwr-text-xs: 12px;
+  --vwr-text-sm: 13px;
+  --vwr-text-md: 14px;
+  --vwr-text-lg: 16px;
+  --vwr-title-sm: 18px;
+  --vwr-title-md: 22px;
+  --vwr-title-lg: 30px;
+  --vwr-title-xl: 46px;
+  --vwr-leading: 1.5;
+
+  --vwr-space-1: 4px;
+  --vwr-space-2: 8px;
+  --vwr-space-3: 12px;
+  --vwr-space-4: 16px;
+  --vwr-space-5: 24px;
+  --vwr-space-6: 32px;
+  --vwr-space-7: 48px;
+
+  --vwr-radius-control: 4px;    /* buttons, fields, chips, badges */
+  --vwr-radius-card: 8px;       /* cards, menus, posters */
+  --vwr-radius-window: 12px;    /* dialogs, sheets, the player's frame */
+  --vwr-radius-feature: 28px;   /* one large feature card on a public page, nowhere else */
+  --vwr-radius-pill: 999px;     /* counts, the switch, progress */
+
+  --vwr-control: 36px;
+  --vwr-control-sm: 28px;
+  --vwr-row: 40px;
+  --vwr-bar: 56px;
+  --vwr-gutter: 32px;
+  --vwr-poster: 168px;
+  --vwr-ring: 2px;
+  --vwr-icon: 20px;
+
+  --vwr-shadow: 0 16px 48px rgba(6, 3, 14, 0.55);
+  --vwr-fast: 150ms;            /* hover, press */
+  --vwr-panel: 250ms;           /* menus, panels, windows */
+  --vwr-ease: cubic-bezier(0.2, 0, 0, 1);
+}
+[data-theme="paper"] { color-scheme: light; --vwr-shadow: 0 12px 32px rgba(70, 55, 25, 0.18); }
+
+/* phone: bigger text and targets, one column */
+:root[data-screen="phone"], [data-screen="phone"] {
+  --vwr-text-xs: 13px; --vwr-text-sm: 14px; --vwr-text-md: 16px; --vwr-text-lg: 17px; --vwr-title-xl: 32px; --vwr-title-lg: 26px;
+  --vwr-control: 44px; --vwr-control-sm: 44px; --vwr-row: 52px; --vwr-gutter: 16px; --vwr-poster: 124px; --vwr-icon: 22px;
+}
+@media (max-width: 768px) {
+  :root:not([data-screen]) {
+    --vwr-text-xs: 13px; --vwr-text-sm: 14px; --vwr-text-md: 16px; --vwr-text-lg: 17px; --vwr-title-xl: 32px; --vwr-title-lg: 26px;
+    --vwr-control: 44px; --vwr-control-sm: 44px; --vwr-row: 52px; --vwr-gutter: 16px; --vwr-poster: 124px; --vwr-icon: 22px;
+  }
+}
+/* TV: read from the couch, driven by a remote */
+:root[data-screen="tv"], [data-screen="tv"] {
+  --vwr-text-xs: 18px; --vwr-text-sm: 20px; --vwr-text-md: 22px; --vwr-text-lg: 26px;
+  --vwr-title-sm: 28px; --vwr-title-md: 34px; --vwr-title-lg: 44px; --vwr-title-xl: 68px;
+  --vwr-control: 60px; --vwr-control-sm: 48px; --vwr-row: 72px; --vwr-bar: 88px; --vwr-gutter: 64px; --vwr-poster: 230px;
+  --vwr-ring: 4px; --vwr-icon: 30px;
+}
+
+/* Reduced motion is the app's own setting (<html data-motion="reduced">), off by default. The system's preference
+   counts only in an app that sets neither value. */
+:root[data-motion="reduced"] { --vwr-fast: 0ms; --vwr-panel: 0ms; }
+:root[data-motion="reduced"] *, :root[data-motion="reduced"] *::before, :root[data-motion="reduced"] *::after { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion]) { --vwr-fast: 0ms; --vwr-panel: 0ms; }
+  :root:not([data-motion]) *, :root:not([data-motion]) *::before, :root:not([data-motion]) *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---- base ---- */
+.vwr, .vwr *, .vwr *::before, .vwr *::after { box-sizing: border-box; }
+.vwr { margin: 0; background: var(--vwr-bg); color: var(--vwr-text); font: 400 var(--vwr-text-md) / var(--vwr-leading) var(--vwr-font-text); }
+.vwr-ground { background: var(--vwr-ground); background-attachment: fixed; min-height: 100vh; }
+:where(.vwr) :where(button, input, select, textarea) { font: inherit; color: inherit; }
+:where(.vwr) :where(button) { background: none; border: 0; padding: 0; cursor: pointer; }
+:where(.vwr) :where(a) { color: var(--vwr-violet); text-underline-offset: 3px; }
+:where(.vwr) :where(h1, h2, h3, h4, p, ul, dl, dd, figure) { margin: 0; }
+.vwr :where(h1, h2, h3, h4), .vwr-title { font-family: var(--vwr-font-title); font-weight: 500; line-height: 1.15; color: var(--vwr-title); text-wrap: balance; }
+.vwr :where(h1) { font-size: var(--vwr-title-lg); }
+.vwr :where(h2) { font-size: var(--vwr-title-md); }
+.vwr :where(h3) { font-size: var(--vwr-title-sm); }
+.vwr :focus { outline: none; }
+.vwr :focus-visible { outline: var(--vwr-ring) solid var(--vwr-focus); outline-offset: 2px; }
+.vwr ::selection { background: var(--vwr-violet-to); color: #160e26; }
+.vwr * { scrollbar-width: thin; scrollbar-color: var(--vwr-line-strong) transparent; }
+
+.vwr-data { font-family: var(--vwr-font-data); font-size: 0.93em; font-variant-numeric: tabular-nums; }
+.vwr-muted { color: var(--vwr-muted); }
+.vwr-gold { color: var(--vwr-gold); }
+.vwr-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

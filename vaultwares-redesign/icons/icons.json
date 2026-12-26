@@ -1,0 +1,1092 @@
+{
+ "stroke": 1.5,
+ "viewBox": "0 0 24 24",
+ "icons": [
+  {
+   "name": "activity",
+   "component": "IconActivity",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "alert-circle",
+   "component": "IconAlertCircle",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "alert-triangle",
+   "component": "IconAlertTriangle",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "api",
+   "component": "IconApi",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "archive",
+   "component": "IconArchive",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "arrow-down",
+   "component": "IconArrowDown",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "arrow-left",
+   "component": "IconArrowLeft",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "arrow-right",
+   "component": "IconArrowRight",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "arrow-up",
+   "component": "IconArrowUp",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "back-10",
+   "component": "IconBack10",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "bar-chart",
+   "component": "IconBarChart",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "bell",
+   "component": "IconBell",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "bell-off",
+   "component": "IconBellOff",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "book",
+   "component": "IconBook",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "bookmark",
+   "component": "IconBookmark",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "bookmark-filled",
+   "component": "IconBookmarkFilled",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "bot",
+   "component": "IconBot",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "brush",
+   "component": "IconBrush",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "bug",
+   "component": "IconBug",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "calendar",
+   "component": "IconCalendar",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "camera",
+   "component": "IconCamera",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "cctv",
+   "component": "IconCctv",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "check",
+   "component": "IconCheck",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "check-circle",
+   "component": "IconCheckCircle",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "chevron-down",
+   "component": "IconChevronDown",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "chevron-left",
+   "component": "IconChevronLeft",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "chevron-right",
+   "component": "IconChevronRight",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "chevron-up",
+   "component": "IconChevronUp",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "clipboard",
+   "component": "IconClipboard",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "clock",
+   "component": "IconClock",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "close",
+   "component": "IconClose",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "cloud",
+   "component": "IconCloud",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "cloud-download",
+   "component": "IconCloudDownload",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "cloud-upload",
+   "component": "IconCloudUpload",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "code",
+   "component": "IconCode",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "columns",
+   "component": "IconColumns",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "compress",
+   "component": "IconCompress",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "copy",
+   "component": "IconCopy",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "cpu",
+   "component": "IconCpu",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "crop",
+   "component": "IconCrop",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "cursor",
+   "component": "IconCursor",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "dashboard",
+   "component": "IconDashboard",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "database",
+   "component": "IconDatabase",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "document",
+   "component": "IconDocument",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "download",
+   "component": "IconDownload",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "edit",
+   "component": "IconEdit",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "episodes",
+   "component": "IconEpisodes",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "expand",
+   "component": "IconExpand",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "external-link",
+   "component": "IconExternalLink",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "eye",
+   "component": "IconEye",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "eye-off",
+   "component": "IconEyeOff",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "face",
+   "component": "IconFace",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "fast-forward",
+   "component": "IconFastForward",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "file-code",
+   "component": "IconFileCode",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "file-plus",
+   "component": "IconFilePlus",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "file-text",
+   "component": "IconFileText",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "film",
+   "component": "IconFilm",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "filter",
+   "component": "IconFilter",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "fingerprint",
+   "component": "IconFingerprint",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "firewall",
+   "component": "IconFirewall",
+   "category": "security",
+   "source": "shared shape"
+  },
+  {
+   "name": "flag",
+   "component": "IconFlag",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "flip",
+   "component": "IconFlip",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "folder",
+   "component": "IconFolder",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "folder-open",
+   "component": "IconFolderOpen",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "folder-plus",
+   "component": "IconFolderPlus",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "forward-10",
+   "component": "IconForward10",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "fullscreen",
+   "component": "IconFullscreen",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "git-branch",
+   "component": "IconGitBranch",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "git-commit",
+   "component": "IconGitCommit",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "git-merge",
+   "component": "IconGitMerge",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "globe",
+   "component": "IconGlobe",
+   "category": "communication",
+   "source": "own"
+  },
+  {
+   "name": "grid",
+   "component": "IconGrid",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "hard-drive",
+   "component": "IconHardDrive",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "hash",
+   "component": "IconHash",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "heart",
+   "component": "IconHeart",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "heart-filled",
+   "component": "IconHeartFilled",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "help",
+   "component": "IconHelp",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "history",
+   "component": "IconHistory",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "home",
+   "component": "IconHome",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "hourglass",
+   "component": "IconHourglass",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "image",
+   "component": "IconImage",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "inbox",
+   "component": "IconInbox",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "info",
+   "component": "IconInfo",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "key",
+   "component": "IconKey",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "keyboard",
+   "component": "IconKeyboard",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "layers",
+   "component": "IconLayers",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "link",
+   "component": "IconLink",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "list",
+   "component": "IconList",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "loader",
+   "component": "IconLoader",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "lock",
+   "component": "IconLock",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "log",
+   "component": "IconLog",
+   "category": "documents",
+   "source": "shared shape"
+  },
+  {
+   "name": "login",
+   "component": "IconLogin",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "logout",
+   "component": "IconLogout",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "mail",
+   "component": "IconMail",
+   "category": "communication",
+   "source": "own"
+  },
+  {
+   "name": "map",
+   "component": "IconMap",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "markup",
+   "component": "IconMarkup",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "maximize",
+   "component": "IconMaximize",
+   "category": "window",
+   "source": "shared shape"
+  },
+  {
+   "name": "menu",
+   "component": "IconMenu",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "message",
+   "component": "IconMessage",
+   "category": "communication",
+   "source": "own"
+  },
+  {
+   "name": "mic",
+   "component": "IconMic",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "minimize",
+   "component": "IconMinimize",
+   "category": "window",
+   "source": "shared shape"
+  },
+  {
+   "name": "minus",
+   "component": "IconMinus",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "monitor",
+   "component": "IconMonitor",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "moon",
+   "component": "IconMoon",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "more-h",
+   "component": "IconMoreH",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "more-v",
+   "component": "IconMoreV",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "music",
+   "component": "IconMusic",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "network",
+   "component": "IconNetwork",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "package",
+   "component": "IconPackage",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "paperclip",
+   "component": "IconPaperclip",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "pause",
+   "component": "IconPause",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "phone",
+   "component": "IconPhone",
+   "category": "communication",
+   "source": "own"
+  },
+  {
+   "name": "picture-in-picture",
+   "component": "IconPictureInPicture",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "pie-chart",
+   "component": "IconPieChart",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "pin",
+   "component": "IconPin",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "play",
+   "component": "IconPlay",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "plug",
+   "component": "IconPlug",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "plus",
+   "component": "IconPlus",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "plus-circle",
+   "component": "IconPlusCircle",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "poster",
+   "component": "IconPoster",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "power",
+   "component": "IconPower",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "radar",
+   "component": "IconRadar",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "record",
+   "component": "IconRecord",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "redo",
+   "component": "IconRedo",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "refresh",
+   "component": "IconRefresh",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "repeat",
+   "component": "IconRepeat",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "restore",
+   "component": "IconRestore",
+   "category": "window",
+   "source": "shared shape"
+  },
+  {
+   "name": "rewind",
+   "component": "IconRewind",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "rotate-ccw",
+   "component": "IconRotateCcw",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "rotate-cw",
+   "component": "IconRotateCw",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "router",
+   "component": "IconRouter",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "save",
+   "component": "IconSave",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "scan",
+   "component": "IconScan",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "screen-share",
+   "component": "IconScreenShare",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "search",
+   "component": "IconSearch",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "send",
+   "component": "IconSend",
+   "category": "communication",
+   "source": "own"
+  },
+  {
+   "name": "server",
+   "component": "IconServer",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "settings",
+   "component": "IconSettings",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "share",
+   "component": "IconShare",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "shield",
+   "component": "IconShield",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "shield-alert",
+   "component": "IconShieldAlert",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "shield-check",
+   "component": "IconShieldCheck",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "shuffle",
+   "component": "IconShuffle",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "sidebar",
+   "component": "IconSidebar",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "skip-back",
+   "component": "IconSkipBack",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "skip-forward",
+   "component": "IconSkipForward",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "sliders",
+   "component": "IconSliders",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "smartphone",
+   "component": "IconSmartphone",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "sort",
+   "component": "IconSort",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "sparkle",
+   "component": "IconSparkle",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "star",
+   "component": "IconStar",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "star-filled",
+   "component": "IconStarFilled",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "stop",
+   "component": "IconStop",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "subtitles",
+   "component": "IconSubtitles",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "sun",
+   "component": "IconSun",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "table",
+   "component": "IconTable",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "tag",
+   "component": "IconTag",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "target",
+   "component": "IconTarget",
+   "category": "monitoring",
+   "source": "shared shape"
+  },
+  {
+   "name": "terminal",
+   "component": "IconTerminal",
+   "category": "data",
+   "source": "own"
+  },
+  {
+   "name": "toggle",
+   "component": "IconToggle",
+   "category": "utility",
+   "source": "shared shape"
+  },
+  {
+   "name": "trash",
+   "component": "IconTrash",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "trend-down",
+   "component": "IconTrendDown",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "trend-up",
+   "component": "IconTrendUp",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "tv",
+   "component": "IconTv",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "type",
+   "component": "IconType",
+   "category": "editing",
+   "source": "shared shape"
+  },
+  {
+   "name": "undo",
+   "component": "IconUndo",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "unlock",
+   "component": "IconUnlock",
+   "category": "security",
+   "source": "own"
+  },
+  {
+   "name": "upload",
+   "component": "IconUpload",
+   "category": "actions",
+   "source": "own"
+  },
+  {
+   "name": "user",
+   "component": "IconUser",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "user-plus",
+   "component": "IconUserPlus",
+   "category": "navigation",
+   "source": "shared shape"
+  },
+  {
+   "name": "users",
+   "component": "IconUsers",
+   "category": "navigation",
+   "source": "own"
+  },
+  {
+   "name": "video",
+   "component": "IconVideo",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "volume",
+   "component": "IconVolume",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "volume-low",
+   "component": "IconVolumeLow",
+   "category": "media",
+   "source": "shared shape"
+  },
+  {
+   "name": "volume-mute",
+   "component": "IconVolumeMute",
+   "category": "media",
+   "source": "own"
+  },
+  {
+   "name": "wand",
+   "component": "IconWand",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "wifi",
+   "component": "IconWifi",
+   "category": "data",
+   "source": "shared shape"
+  },
+  {
+   "name": "x-circle",
+   "component": "IconXCircle",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "zap",
+   "component": "IconZap",
+   "category": "monitoring",
+   "source": "own"
+  },
+  {
+   "name": "zoom-in",
+   "component": "IconZoomIn",
+   "category": "actions",
+   "source": "shared shape"
+  },
+  {
+   "name": "zoom-out",
+   "component": "IconZoomOut",
+   "category": "actions",
+   "source": "shared shape"
+  }
+ ]
+}
