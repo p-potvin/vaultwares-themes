@@ -60,7 +60,7 @@ LATIN_EXT = ("U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U
 fonts = []
 for fam, file, w, st in [("Inter Tight", "inter-tight", "100 900", "normal"),
                          ("Inter Tight", "inter-tight", "100 900", "italic"),
-                         ("JetBrains Mono", "jetbrains-mono", "100 800", "normal")]:
+                         ("Geist Mono", "geist-mono", "100 900", "normal")]:
     for sub, rng in (("latin", LATIN), ("latin-ext", LATIN_EXT)):
         fonts.append({"family": fam, "file": f"fonts/{file}-{sub}-wght-{st}.woff2", "weight": w, "style": st,
                       "unicodeRange": rng})
@@ -81,15 +81,15 @@ tokens = {
     "name": "vaultnoir", "version": 1,
     "meta": {"source": "github", "repo": "p-potvin/vaultwares-themes", "ref": "vw-themes-vaultnoir", "package": "vaultnoir",
              "paths": {"tokens": ["vaultnoir/tokens.json"], "fonts": ["vaultnoir/fonts"],
-                       "docs": ["vaultnoir/README.md", "vaultnoir/COMPONENTS.md"]}, "synced": "2026-11-22"},
+                       "docs": ["vaultnoir/README.md", "vaultnoir/COMPONENTS.md"]}, "synced": "2026-12-26"},
     "color": {"themes": [{"id": "dark", "name": "Dark"}, {"id": "light", "name": "Light"}], "tokens": colors},
     "type": {
         "fonts": fonts,
         "families": {"ui": "\"Inter Tight\", ui-sans-serif, system-ui, \"Segoe UI\", sans-serif",
-                     "mono": "\"JetBrains Mono\", ui-monospace, Consolas, monospace"},
+                     "mono": "\"Geist Mono\", ui-monospace, Consolas, monospace"},
         "groups": [
             {"name": "Headings", "family": "ui", "styles": styles([
-                ("h1", "29px", 1.2, 600, "Page title.", "Heat (1995)"),
+                ("h1", "29px", 1.2, 600, "Page title.", "The Lantern Coast"),
                 ("h2", "24px", 1.2, 600, "Section title on a detail page."),
                 ("h3", "20px", 1.2, 600, "Panel title."),
                 ("h4", "17px", 1.2, 600, "Section heads in a grid page.")])},
@@ -101,7 +101,7 @@ tokens = {
             {"name": "Mono", "family": "mono", "styles": styles([
                 ("num", "14px", 1.45, 500, "Numbers and durations, tabular.", "29,990 · 2h 50m"),
                 ("stat", "20px", 1.2, 600, "Stat tiles."),
-                ("kbd", "11px", 1.3, 500, "Keys, ids, badges.", "G T · tt0113277")])}]},
+                ("kbd", "11px", 1.3, 500, "Keys, ids, badges.", "G T · nm-20418")])}]},
     "spacing": {"tokens": [{"name": f"vwnr-space-{n}", "value": f"{v}px", "usage": u} for n, v, u in [
         (1, 4, "Icon to label inside small chips."), (2, 8, "Gap between controls in a row."),
         (3, 12, "Grid gap, toolbar padding."), (4, 16, "Page gutter, panel padding."), (5, 20, "Modal padding."),
@@ -128,5 +128,6 @@ blocks = re.findall(r'(:root[^{]*data-accent="(?:sky|violet|pink|amber)"[^{]*\{[
 css = ("/* vaultnoir: base, the four other accents (data-accent), components. Colours come from tokens.json. */\n"
        + base + "\n" + "\n".join(blocks) + "\n" + (V / "components.css").read_text(encoding="utf-8"))
 assert "</style" not in css
+(S / "components").mkdir(parents=True, exist_ok=True)
 (S / "components" / "bundle.css").write_text(css, encoding="utf-8", newline="\n")
 print(len(colors), "colours;", len(blocks), "accent blocks;", len(css), "bytes of css")

@@ -8,6 +8,7 @@ import {
 } from "../icons/react";
 
 export * from "../icons/react";
+export * from "./charts";
 
 type Div = React.HTMLAttributes<HTMLDivElement>;
 type Tone = "online" | "relay" | "warning" | "alert" | "sync" | "idle";

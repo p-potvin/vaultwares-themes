@@ -25,4 +25,10 @@ app root so the base rules apply.
 | Empty | `vwnr-empty` | `Empty` | One line saying why, plus one action. |
 | Error / notice | `vwnr-alert` (+ `warning`, `info`) | `Alert` | Shown inline with the gateway's message and a Retry button. |
 | Toasts | `vwnr-toasts`, `vwnr-toast` (`error`, `success`) | `Toasts` | For background events only, bottom right. |
+| Window bar | `vwnr-winbar`, `vwnr-wintabs`/`vwnr-wintab`, `vwnr-crumbs`, `vwnr-winbar-end`, `vwnr-winbuttons` | `WindowBar` | One row for an app with tabs. The bottom line is drawn last: nothing hides it. Electron's own buttons need an overlay of the bar's height minus 1 px, in a solid colour. |
+| Suggestions | `vwnr-suggest` (+ `short`, `grows`), `vwnr-suggest-pop`, `-row`, `-help` | `SuggestSearch` | `short` is about 100 px. `grows` widens it while typing: pass it with one or two tabs open. |
+| Scene card | `vwnr-card vwnr-scene`, `vwnr-card-seen` | `SceneCard` | Click or Space: quick look. Enter or double click: the page. |
+| Person, studio | `vwnr-card`, `vwnr-card-media poster` or `logo` | `PersonCard`, `CastRow` (`vwnr-cast`) | Initials when there is no picture. |
+| Quick look | `vwnr-peek`, `vwnr-peek-pic`, `vwnr-facts` | `QuickLook` | 440 px at the right; the list stays usable. |
+| Player | `vwnr-player` (`full`, `idle`), `top`, `bottom`, `lane`, `track`, `set` | `Player`, `clock` | Controls only; the app owns the `<video>`. Dark in both themes. |
 | Theme | `data-theme`, `data-accent` on `<html>` | `useTheme` | `system` follows the OS setting. |

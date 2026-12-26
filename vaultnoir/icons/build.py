@@ -44,6 +44,18 @@ ADDED = {
     "Play": '<path d="M6 4l10 6-10 6z" />',
     "Bell": '<path d="M5 13.5V9a5 5 0 0 1 10 0v4.5l1.5 1.5h-13z" /><path d="M8.5 17h3" />',
     "Globe": '<circle cx="10" cy="10" r="7.5" /><path d="M2.5 10h15M10 2.5c2 2.2 3 4.7 3 7.5s-1 5.3-3 7.5c-2-2.2-3-4.7-3-7.5s1-5.3 3-7.5z" />',
+    "Pause": '<path d="M6.5 4v12M13.5 4v12" />',
+    "Subtitles": '<rect x="2.5" y="4" width="15" height="12" rx="1.5" /><path d="M5.5 10h3M11 10h3.5M5.5 13h5M13 13h1.5" />',
+    "Pip": '<rect x="2.5" y="4" width="15" height="12" rx="1.5" /><rect x="10" y="9.8" width="5" height="3.7" rx=".6" fill="currentColor" />',
+    "Marker": '<path d="M5.5 17.5V3h9.5l-2.4 3.7L15 10.4H5.5" />',
+    "Source": '<path d="M3 6h7M14.5 6H17M3 14h2.5M10 14h7" /><circle cx="12.2" cy="6" r="2" /><circle cx="7.7" cy="14" r="2" />',
+    "Back10": '<path d="M3.9 6A7.3 7.3 0 1 1 2.7 10" /><path d="M3.5 2.4v3.8h3.8" /><path d="M7.6 8v4.3M7.6 8l-1.2.8" /><ellipse cx="11.7" cy="10.15" rx="1.6" ry="2.15" />',
+    "Forward10": '<path d="M16.1 6A7.3 7.3 0 1 0 17.3 10" /><path d="M16.5 2.4v3.8h-3.8" /><path d="M7.6 8v4.3M7.6 8l-1.2.8" /><ellipse cx="11.7" cy="10.15" rx="1.6" ry="2.15" />',
+    "Bookmark": '<path d="M5.5 3h9v14L10 13.4 5.5 17z" />',
+    "Folder": '<path d="M2.5 5.5a1.5 1.5 0 0 1 1.5-1.5h3.5l2 2.2H16a1.5 1.5 0 0 1 1.5 1.5v6.8A1.5 1.5 0 0 1 16 16H4a1.5 1.5 0 0 1-1.5-1.5z" />',
+    "WindowMin": '<path d="M5 10h10" />',
+    "WindowMax": '<rect x="5" y="5" width="10" height="10" rx="1" />',
+    "WindowRestore": '<rect x="4.5" y="7.5" width="8" height="8" rx="1" /><path d="M7.5 7.5v-2a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2" />',
 }
 
 

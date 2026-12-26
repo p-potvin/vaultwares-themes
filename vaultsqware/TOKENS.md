@@ -130,3 +130,14 @@ All motion respects `prefers-reduced-motion`.
 
 `--vwsq-focus-ring` is `2px solid` coral at `2px` offset. Coral rather than iris
 so the ring stays legible on top of iris-filled primary buttons.
+
+## 9. Charts
+
+| Token | Value | Use |
+|---|---|---|
+| `--vwsq-chart-1` … `-6` | `#6e7bf2` `#e8704e` `#1ba89c` `#c98a1e` `#d765a8` `#3f9bd6` | Names, always in this order |
+| `--vwsq-chart-other` | `#8a92a5` | "Other", and what is out of focus |
+| `--vwsq-chart-ramp-1` … `-5` | `#4551b8` `#5866dc` `#8189f5` `#98a1f7` `#dde0fd` | Amounts, least to most |
+| `--vwsq-chart-line` | `#2c3240` | Grid and axes |
+
+Checked on `--vwsq-console-raised` for colour blindness (neighbours at least 8 apart) and 3:1 contrast. Change one and check again.

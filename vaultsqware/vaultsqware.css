@@ -145,6 +145,26 @@
   --vwsq-spine-12: hsl(310 65% 72%);
 
   /* ----------------------------------------------------------------------
+     CHARTS — for the console region only. Six colours for names, always in
+     this order, checked for colour blindness and 3:1 on console-raised; a
+     seventh name joins "Other". One iris ramp for amounts, dim to bright.
+     States keep the signal colours.
+     ---------------------------------------------------------------------- */
+  --vwsq-chart-1: #6e7bf2;            /* iris                               */
+  --vwsq-chart-2: #e8704e;            /* coral                              */
+  --vwsq-chart-3: #1ba89c;            /* teal                               */
+  --vwsq-chart-4: #c98a1e;            /* ochre                              */
+  --vwsq-chart-5: #d765a8;            /* rose                               */
+  --vwsq-chart-6: #3f9bd6;            /* blue                               */
+  --vwsq-chart-other: #8a92a5;        /* "Other", and what is out of focus  */
+  --vwsq-chart-ramp-1: #4551b8;       /* least                              */
+  --vwsq-chart-ramp-2: #5866dc;
+  --vwsq-chart-ramp-3: #8189f5;
+  --vwsq-chart-ramp-4: #98a1f7;
+  --vwsq-chart-ramp-5: #dde0fd;       /* most                               */
+  --vwsq-chart-line: #2c3240;         /* grid and axes: one step off        */
+
+  /* ----------------------------------------------------------------------
      GEOMETRY — inherited rhythm from the Redesign implementation.
      ---------------------------------------------------------------------- */
   --vwsq-radius-card: 28px;

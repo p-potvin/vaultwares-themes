@@ -10,8 +10,8 @@ later.
 | Regions | console (obsidian) + warm (bone) rail, together | one surface: near-black (dark) or near-white (light) |
 | Modes | none (both regions at once) | dark (default) and light, `data-theme` |
 | Accent | iris + coral | one accent, five choices: red (default), sky, violet, pink, amber, `data-accent` |
-| Fonts | Manrope + SUSE Mono | Inter Tight + JetBrains Mono |
-| Icons | 164 gapped-edge | Panopticam's hand-drawn set, extended (61) |
+| Fonts | Manrope + SUSE Mono | Inter Tight + Geist Mono |
+| Icons | 173 gapped-edge | Panopticam's hand-drawn set, extended (73) |
 | Navigation | warm rail | 56 px top bar, most-used pages first, "All pages" menu |
 
 ## The design contract (agreed Sun, 22 Nov 2026)
@@ -38,7 +38,7 @@ later.
   - Badges are pills.
 - **Icons**: 20 px grid, 1.6 stroke, round caps, outline only, `currentColor`, used at 16, 18 and 20 px. They are
   filled only for "on" variants.
-- **Type**: Inter Tight and JetBrains Mono, packaged locally.
+- **Type**: Inter Tight and Geist Mono, packaged locally.
   - Body is 14 / 1.45 on a 1.2 scale (12, 14, 17, 20, 24, 29).
   - Mono is used for numbers, durations, ids and keys.
 - **Motion**: 120 to 150 ms ease-out on hover, focus, chips, menus and toasts. There are no page transitions and no
@@ -75,7 +75,7 @@ later.
 - [react/](./react/index.tsx): typed React 19 wrappers, which also re-export every icon. They work in Preact through
   `preact/compat`.
 - [icons/](./icons/build.py): the source is `icons/build.py` (the new icons, `ADDED`) plus `icons/_panopticam.json` (Panopticam's set). Running `python icons/build.py` writes `icons.json`, `svg/`, `sprite.svg` and `react/index.tsx`, all generated: never edit those by hand.
-- [fonts/](./fonts/fonts.css): Inter Tight and JetBrains Mono, both variable and under the SIL OFL. Latin and
+- [fonts/](./fonts/fonts.css): Inter Tight and Geist Mono, both variable and under the SIL OFL. Latin and
   latin-ext only.
 - [preview/](./preview/src/main.tsx): a live page with every component in both modes and all five accents.
 

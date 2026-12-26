@@ -1,5 +1,5 @@
 /* vaultnoir: Panopticam's UI as a design system (operator, Sun, 22 Nov 2026).
-   Near-black neutrals, one accent (red by default), Inter Tight + JetBrains Mono, quick motion, dark + light.
+   Near-black neutrals, one accent (red by default), Inter Tight + Geist Mono, quick motion, dark + light.
    Colours live in tokens.css (generated, checked against WCAG AA); this file adds the geometry, type, motion and
    base elements. Never use a raw hex outside tokens.css: reference --vwnr-* tokens. */
 
@@ -11,7 +11,7 @@
 
   /* type: body 14 / 1.45, scale 1.2 */
   --vwnr-font-ui: "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --vwnr-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --vwnr-font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
   --vwnr-text-xs: 11px;
   --vwnr-text-sm: 12px;
   --vwnr-text-md: 14px;

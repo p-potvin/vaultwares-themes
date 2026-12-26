@@ -59,7 +59,14 @@ Scoped per region, because the two have opposite luminance:
 - Inside `.vwsq-warm-rail` — transparent track, `--vwsq-warm-muted` thumb.
   Nearly invisible until used.
 
-## 6. Accessibility floor
+## 6. Charts
+
+Console region only, in React (`react/charts.tsx`), without a chart library: `Figure`, `LineChart`, `BarChart`, `Histogram`,
+`Heatmap`, `Timeline`, `ShareBar`, `BoxPlot`, `DayRing`, `RaceChart`, each inside a `ChartCard` (title, legend, "Numbers" button).
+Which one to use and the colour rules: [claude-design/charts.md](./claude-design/charts.md). A chart needs its width from its
+parent; it draws itself again when that changes. Give it a `label`, and give the card its `numbers`.
+
+## 7. Accessibility floor
 
 - `:focus-visible` → `2px solid` coral, `2px` offset, on every interactive element.
 - WCAG AA (4.5:1) minimum for body text in both regions.
