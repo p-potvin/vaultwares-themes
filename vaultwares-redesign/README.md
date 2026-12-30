@@ -6,7 +6,7 @@ is [claude-design/README.ds.md](claude-design/README.ds.md), the same text as in
 
 - **Violet acts, gold signs.** Violet marks what you can press; gold is for the name, the logo and ratings only.
 - **Dark apps, paper documents.** There is no switch: `console` is for apps, `paper` for what is read or printed.
-- Pridi for titles, Google Sans Flex for text, JetBrains Mono for data. Corners 4, 8 and 12px. 14px text, 36px controls.
+- Arvo for titles (Pridi for the letters it lacks), Google Sans Flex for text, JetBrains Mono for data. Corners 4, 8 and 12px. 14px text, 36px controls.
 - Quick and quiet motion. "Reduced motion" is a setting of the app, off by default, set as `data-motion="reduced"`.
 
 | File | What |

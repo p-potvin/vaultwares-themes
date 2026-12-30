@@ -1,6 +1,8 @@
 /* VaultWares Redesign fonts, packaged with the apps (SIL OFL 1.1), Latin only (English and French):
-   Pridi for titles, Google Sans Flex for text and controls, JetBrains Mono for data. No request leaves the app.
+   Arvo for titles (Pridi behind it: Arvo has no "œ"), Google Sans Flex for text and controls, JetBrains Mono for data. No request leaves the app.
    Google Sans Flex is cut down from its variable file: weight 400 to 700, normal width, no slant. */
+@font-face { font-family: "Arvo"; font-weight: 400; font-display: swap; src: url(./arvo-400.woff2) format("woff2"); }
+@font-face { font-family: "Arvo"; font-weight: 700; font-display: swap; src: url(./arvo-700.woff2) format("woff2"); }
 @font-face { font-family: "Pridi"; font-weight: 500; font-display: swap; src: url(./pridi-500.woff2) format("woff2"); }
 @font-face { font-family: "Pridi"; font-weight: 600; font-display: swap; src: url(./pridi-600.woff2) format("woff2"); }
 @font-face { font-family: "Google Sans Flex"; font-weight: 400 700; font-display: swap; src: url(./google-sans-flex-400-700.woff2) format("woff2"); }
